@@ -1,8 +1,8 @@
 {
- "version": "2026.11.28.0342",
- "url": "https://github.com/V4MPP1R3/saybox-releases/releases/download/v2026.11.28.0342/Saybox-Setup.exe",
- "sha256": "706b6254e0396739aaf4a1a736e5030da6c11114feeaa492e71dac0a48789261",
- "size": 83400147,
- "notes": "- The offline translator frees its memory when you're not translating\n- 28 more soundboard sounds to start with (cheers, boos, laughs, fanfare, jackpot and more)\n- 25 more meme sounds on the starter soundboard (new installs)",
- "sig": "xMAN-vshRo_yf3HIkAnXTVpKUOe9KoPGBU77H7NdkIImTk6tLsmV17tX3q1Z-sxENrK7bva61BMonqJQ7As0DA"
+ "version": "2026.11.28.0651",
+ "url": "https://github.com/V4MPP1R3/saybox-releases/releases/download/v2026.11.28.0651/Saybox-Setup.exe",
+ "sha256": "d14204ec1874fd5f26923c2c2a0c58cb4d292988402354b129480d504b46cf95",
+ "size": 83400142,
+ "notes": "- The 53 new starter sounds now also appear on soundboards you already have",
+ "sig": "I56k3qQiXQvaYHAHELSQG43_xmNgLaKgvf1OUQKg1FCisZcSd9Ic4Vh7YGmOvH9k281kGKzWwT4I2J07KpgKBg"
 }
