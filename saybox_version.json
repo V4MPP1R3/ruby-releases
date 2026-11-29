@@ -1,8 +1,8 @@
 {
- "version": "2026.11.28.0651",
- "url": "https://github.com/V4MPP1R3/saybox-releases/releases/download/v2026.11.28.0651/Saybox-Setup.exe",
- "sha256": "d14204ec1874fd5f26923c2c2a0c58cb4d292988402354b129480d504b46cf95",
- "size": 83400142,
- "notes": "- The 53 new starter sounds now also appear on soundboards you already have",
- "sig": "I56k3qQiXQvaYHAHELSQG43_xmNgLaKgvf1OUQKg1FCisZcSd9Ic4Vh7YGmOvH9k281kGKzWwT4I2J07KpgKBg"
+ "version": "2026.11.28.2233",
+ "url": "https://github.com/V4MPP1R3/saybox-releases/releases/download/v2026.11.28.2233/Saybox-Setup.exe",
+ "sha256": "5a4bc560ebe0794eb269cdadd9fbf4557ad99c4915c735a8d4c5d0262ce61a31",
+ "size": 83409462,
+ "notes": "- Remote link now connects on PCs where it said it couldn't reach ntfy.sh",
+ "sig": "KtDQi3PCGzFSGWIQFiwX3F6-BMOh_wQ7pcUzENYT7v5WW1QF_xIqjhyFN0F8Qji1yI7mqjwcm2lHMSDQjfoMCQ"
 }
