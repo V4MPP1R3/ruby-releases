@@ -1,0 +1,10 @@
+{
+ "version": "2026.12.11.0623",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.11.0623/Ruby-Setup.exe",
+ "sha256": "edb042428f8328cc4dcec70c96439bcd2b48d98920819eba34da6fbfadd97c25",
+ "size": 83730814,
+ "notes": "- Clearer warning when two Ruby windows are open at once\n- Ruby now checks its own files when it starts, and says so if any were changed or damaged\n- Switch VRChat avatars from Ruby (Tools > Your avatars) or by saying \"avatar <name>\"\n- Remote link: Ruby answers each command on the page, shows when it's connected, and 'remote on / off' by voice\n- Remote link does nothing while Ruby is asleep",
+ "sig": "RtpVS8VtgYTU-tvA5-dvRomZQYov416AijruMB-PLRI8r5bFAGJ6bFKomR8PdOrr2RPmgt6TIzoPZzFWd4myDg",
+ "notes_more": "- Guest links: give each friend their own Remote link to your Ruby, and remove one without changing the others\n- Remote link is clearer: My link, People who can use my Ruby (friends, or guests for as many hours as you pick), and My friends' Ruby\n- Adding a friend's Ruby fills in the link you copied, with a Paste button too\n- My friends' Ruby shows if each friend's Ruby is on, and greys out Open while it's off\n- Update always offers the newest version, even if Ruby was open when it came out\n- Going back to a page shows it up to date at once (what you're wearing, if friends' Ruby is on)\n- With Close to tray on, Ruby opened by SteamVR waits in the tray instead of popping up\n- Updates install by themselves: type the Setup password once in Ruby's Update window, and after that every update installs the next time you open Ruby\n- What you say no longer gets added onto Ruby's own replies in the chatbox\n- When your licence time or name changes, Ruby picks it up by itself: no new key to paste\n- Clear VRChat's cache from Ruby (Help page), even with VRChat open: the rest clears when you leave or rejoin the world",
+ "sig_more": "juefhw28236TDcJ_NHmJEsqpTukHuaYmj1tlGrer2shsyq5nllTNL7UlQdNonCY5KduMdnvoW7CIw3uGTiHZAQ"
+}
