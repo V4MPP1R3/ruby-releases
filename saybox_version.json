@@ -1,8 +1,10 @@
 {
- "version": "2026.12.11.1231",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.11.1231/Ruby-Setup.exe",
- "sha256": "6d2f58c875ca3476506fc997b2282aa130d173f3a3e7670487c2a649cf58efbe",
- "size": 83678131,
- "notes": "- Smoother Ruby right after it opens: no more small stutters while it gets its pages ready\n- New icon and start-up logo: a ruby gem in a glowing hexagon, with a smoother, more sci-fi start-up animation",
- "sig": "zCnq28-wKUq9TdugyQcHCiFbVuyMruwwMGS4liP7FcwsL0q_N2b-sCFdhuUizhis8cXn_SlJY1LhHYGS21mUBA"
+ "version": "2026.12.11.1621",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.11.1621/Ruby-Setup.exe",
+ "sha256": "9f25e7a0b7708b9fa5a90170704e0f21e9009c62ccbb76569f74d92d64908a5a",
+ "size": 83922378,
+ "notes": "- Better captions of others: translating no longer needs the assistant, slow translations don't hold up captions, and Japanese, Korean and Chinese speech is understood\n- Say \"Ruby, translate this\" (or press Ctrl+Alt+T) to read the text on screen in VRChat and see it in English, also in VR\n- Bigger Ruby icon on the taskbar\n- Short English phrases no longer come out in another language",
+ "sig": "eYChRLmPERYVGWlJrHOqIpO8IdTPX6g0hnZJqI_fEyFGjOxBY5axg2gWhrerhHg7eGA4nJ_kRVC4QoVGFdBrBA",
+ "notes_more": "- New 'Language I speak' setting on the Voice page\n- Once a day Ruby tells its owner which version you run (just an anonymous key number and the version). Settings > Version check-in turns it off\n- New VRChat tools page: save and load your blocklist, faster VRChat settings with Undo, your own player tags and join alerts",
+ "sig_more": "ivMBs6DUii76y0UzePQNwoUZ_DxhsQqxog98lZoqSEqUgRiIB6OI3b-Eq3feSPhsxmZUox7gDXEHT5aCWyYMCw"
 }
