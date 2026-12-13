@@ -1,10 +1,10 @@
 {
- "version": "2026.12.12.1614",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.12.1614/Ruby-Setup.exe",
- "sha256": "c262e2df5f496456746166e791927ea8b7ec6e137c26862f77fb5cf73420ccbb",
- "size": 84139841,
- "notes": "- VRChat tools > Player tags: see everyone in your instance, who has a tag and from where, and tag them right there\n- Player tags: the instance list now shows you on top\n- Player tags: public lists now show every tag, not only warnings (press Refresh once)\n- Your Desktop and Start Menu shortcut now shows the new Ruby logo\n- Player tags show in their own colours (press Refresh on Public lists once)",
- "sig": "RMfNyQPdIKM2_X37QOalGWCO38E_JKLUhUIrU5lrbPdsnnmZE8qAZJ70Sz9aWdFdUYnsCEk9_XtjJnCqHF91Dw",
- "notes_more": "- The \"In this instance\" list updates by itself when people join or leave\n- Animated player tags (rainbow, glitch, scroll...) now move like they do in VRChat\n- New Modules page: switch off the parts of Ruby you don't use, and they're hidden\n- First-time setup asks which parts of Ruby you want\n- Music and Streaming have their own tabs; Speaker is now called Read aloud\n- Sign-ins (Spotify, VRChat, Twitch...) now sit on the page they're for",
- "sig_more": "R0RbGlgEFSVLUX13ndJ2ENr61F4Q4q81ItJAjPvDf3k46kq35IZo3WkgszLJRIuZKr7wLPdl8aTnmtBIyyNEDQ"
+ "version": "2026.12.12.1824",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.12.1824/Ruby-Setup.exe",
+ "sha256": "8e953a53409058f002883932fec233b422c5816599cd44ad0834a18de9efe3c5",
+ "size": 84191347,
+ "notes": "- Sidebar grouped into Everyday, Modules and Ruby, with simpler tab names\n- Fewer pages: Advanced settings now sit where they belong, and the module switches are at the top of Settings\n- Player tags show every FewTags tag, including the big text over the name and about 150 more players\n- Fewer made-up \"ghost\" words, in live words too",
+ "sig": "u-WWDYt_wW_E4seBPLB052ZR785txBNKWPzGk72fKkDGklkkxTsYeIk62MpvcjOZwDh0qGGE4uZpq9_iwP40Aw",
+ "notes_more": "- Help is now part of Settings; sign-ins sit at the top of their page and say what signing in adds",
+ "sig_more": "IOGyaisy9q8K0BMyNKszcFGKVC_Ia87Gmt2LK44q4gYOQG2wTkpprjGO76hfuqq5Bun6GAXXA76N-lvSmunpBw"
 }
