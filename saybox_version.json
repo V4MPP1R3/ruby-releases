@@ -1,10 +1,10 @@
 {
- "version": "2026.12.12.1824",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.12.1824/Ruby-Setup.exe",
- "sha256": "8e953a53409058f002883932fec233b422c5816599cd44ad0834a18de9efe3c5",
- "size": 84191347,
- "notes": "- Sidebar grouped into Everyday, Modules and Ruby, with simpler tab names\n- Fewer pages: Advanced settings now sit where they belong, and the module switches are at the top of Settings\n- Player tags show every FewTags tag, including the big text over the name and about 150 more players\n- Fewer made-up \"ghost\" words, in live words too",
- "sig": "u-WWDYt_wW_E4seBPLB052ZR785txBNKWPzGk72fKkDGklkkxTsYeIk62MpvcjOZwDh0qGGE4uZpq9_iwP40Aw",
- "notes_more": "- Help is now part of Settings; sign-ins sit at the top of their page and say what signing in adds",
- "sig_more": "IOGyaisy9q8K0BMyNKszcFGKVC_Ia87Gmt2LK44q4gYOQG2wTkpprjGO76hfuqq5Bun6GAXXA76N-lvSmunpBw"
+ "version": "2026.12.15.2210",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.15.2210/Ruby-Setup.exe",
+ "sha256": "f0443e443c4942948584ff6da415cff3e80759ad452d1dd901cded41e9b9265c",
+ "size": 84718666,
+ "notes": "- Optimize VRChat now picks your strongest graphics card for VRChat and drops settings that did nothing\n- Music only ducks while you're unmuted in VRChat\n- Home is tidier: 'Last session' is now in Settings, under History & logs\n- Find a player in the tag lists by name, old name or id, tag people by id, and see when their tags were added or changed; join alerts are gone",
+ "sig": "dGOzSKPGUS7zOW8_k0qxONogRTDsJLZ8lE2A4VbVIl6EdexpXSB_cv74czc-7OSTSzJEFWLTBrSw8X4o5TLQCw",
+ "notes_more": "- \"Play music\" starts your Liked Songs when Spotify has nothing to pick up\n- Home's VRChat check says plainly whether VRChat is open and listening\n- \"Oh no\", \"Oh wow\" and \"Okay, so\" keep their first word\n- Player tags: a Profile button opens someone's VRChat page, and clicking a name copies it\n- Optimize VRChat leaves your cache settings alone\n- Optimize VRChat also sets VRChat's graphics to tested settings, with Undo\n- Loading a blocklist is much quicker, and waits instead of stopping if VRChat says slow down\n- Loading a blocklist tells you how many people couldn't be blocked (deleted accounts) instead of counting them as blocked\n- Player tag lists update by themselves once a day\n- Captions of others stay close to real time in busy worlds\n- AI answers come quicker, especially the first one after a break and ones that search the web, and Ollama still closes when it isn't needed\n- The Uncensored AI uses 1 GB less memory\n- A Ruby pinned to the taskbar shows the same filled icon as the open window, and shortcut icons fix themselves if they go blank\n- Speech recognition with Parakeet uses less memory after long sentences",
+ "sig_more": "KNO6fq1k1EPbeDysllK5h2op1NOkXh0IPpqSof_mlMNwJlkGlNGjjh8SDdH8qtdLBNNbfrWG1RheAaOrdUyQBQ"
 }
