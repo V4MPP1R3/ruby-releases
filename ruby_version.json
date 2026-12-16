@@ -1,10 +1,8 @@
 {
- "version": "2026.12.15.2210",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.15.2210/Ruby-Setup.exe",
- "sha256": "f0443e443c4942948584ff6da415cff3e80759ad452d1dd901cded41e9b9265c",
- "size": 84718666,
- "notes": "- Optimize VRChat now picks your strongest graphics card for VRChat and drops settings that did nothing\n- Music only ducks while you're unmuted in VRChat\n- Home is tidier: 'Last session' is now in Settings, under History & logs\n- Find a player in the tag lists by name, old name or id, tag people by id, and see when their tags were added or changed; join alerts are gone",
- "sig": "dGOzSKPGUS7zOW8_k0qxONogRTDsJLZ8lE2A4VbVIl6EdexpXSB_cv74czc-7OSTSzJEFWLTBrSw8X4o5TLQCw",
- "notes_more": "- \"Play music\" starts your Liked Songs when Spotify has nothing to pick up\n- Home's VRChat check says plainly whether VRChat is open and listening\n- \"Oh no\", \"Oh wow\" and \"Okay, so\" keep their first word\n- Player tags: a Profile button opens someone's VRChat page, and clicking a name copies it\n- Optimize VRChat leaves your cache settings alone\n- Optimize VRChat also sets VRChat's graphics to tested settings, with Undo\n- Loading a blocklist is much quicker, and waits instead of stopping if VRChat says slow down\n- Loading a blocklist tells you how many people couldn't be blocked (deleted accounts) instead of counting them as blocked\n- Player tag lists update by themselves once a day\n- Captions of others stay close to real time in busy worlds\n- AI answers come quicker, especially the first one after a break and ones that search the web, and Ollama still closes when it isn't needed\n- The Uncensored AI uses 1 GB less memory\n- A Ruby pinned to the taskbar shows the same filled icon as the open window, and shortcut icons fix themselves if they go blank\n- Speech recognition with Parakeet uses less memory after long sentences",
- "sig_more": "KNO6fq1k1EPbeDysllK5h2op1NOkXh0IPpqSof_mlMNwJlkGlNGjjh8SDdH8qtdLBNNbfrWG1RheAaOrdUyQBQ"
+ "version": "2026.12.16.0318",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.16.0318/Ruby-Setup.exe",
+ "sha256": "cc16cc40da989fd5f76a643adcf03deffb0007a9fa3478ce8d7fac83fd33005c",
+ "size": 84759323,
+ "notes": "- The settings window opens without downloading the online voice list every time\n- If Ruby's speech part crashes, it starts again by itself\n- If Ruby gets stuck, it restarts itself\n- Ruby opens faster: the opening animation finishes as soon as Ruby is ready",
+ "sig": "FWqf7uvd9uEtBL6x6yEI71Pulb_qpuD3I3U1UROuBSTrXt29TX03P41ciqExFk006dILfJGjuh7DWIMWd-KvCw"
 }
