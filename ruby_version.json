@@ -1,8 +1,10 @@
 {
- "version": "2026.12.16.0318",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.16.0318/Ruby-Setup.exe",
- "sha256": "cc16cc40da989fd5f76a643adcf03deffb0007a9fa3478ce8d7fac83fd33005c",
- "size": 84759323,
- "notes": "- The settings window opens without downloading the online voice list every time\n- If Ruby's speech part crashes, it starts again by itself\n- If Ruby gets stuck, it restarts itself\n- Ruby opens faster: the opening animation finishes as soon as Ruby is ready",
- "sig": "FWqf7uvd9uEtBL6x6yEI71Pulb_qpuD3I3U1UROuBSTrXt29TX03P41ciqExFk006dILfJGjuh7DWIMWd-KvCw"
+ "version": "2026.12.17.2126",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.17.2126/Ruby-Setup.exe",
+ "sha256": "f8660e7282e823eb879cbc3a897c676861d667d8ad480b7510fe90fcc36dc323",
+ "size": 84817709,
+ "notes": "- Player tags no longer show your last instance after you close VRChat\n- Player tags say \"Joining a world...\" while you load in, and \"You're the only one here\" when you're alone\n- Player tags: imported supporter lists get their own section, so \"My tags\" stays just yours and the page no longer lags\n- Supporter lists now have a Browse button: look through everyone on them by name and tag anyone",
+ "sig": "d75m8XvH3y48RU0omuhMiX7NVWqL-8tCsB1gtOZRnTJZDtxWXfLiTFd7pKEwyuV8ZnkUNkFoqqt8Qx4WvHN1DA",
+ "notes_more": "- Your own player tags can now have a colour and a moving effect (rainbow, blink, pulse and more)\n- New \"Block flagged players\" button: block everyone you tagged Avoid/Watch, or everyone the public lists mark as malicious, crasher and so on (you pick, and confirm the count first)",
+ "sig_more": "EK824_FIWmkbbD4K1GDuHEJZKnzOWvI6cmgrGaAlJ-692BVuSFR_uDgvNDBsJvRvj6ZDiakFljS0O5GN3klNBg"
 }
