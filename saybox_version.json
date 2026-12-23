@@ -1,10 +1,10 @@
 {
- "version": "2026.12.17.2126",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.17.2126/Ruby-Setup.exe",
- "sha256": "f8660e7282e823eb879cbc3a897c676861d667d8ad480b7510fe90fcc36dc323",
- "size": 84817709,
- "notes": "- Player tags no longer show your last instance after you close VRChat\n- Player tags say \"Joining a world...\" while you load in, and \"You're the only one here\" when you're alone\n- Player tags: imported supporter lists get their own section, so \"My tags\" stays just yours and the page no longer lags\n- Supporter lists now have a Browse button: look through everyone on them by name and tag anyone",
- "sig": "d75m8XvH3y48RU0omuhMiX7NVWqL-8tCsB1gtOZRnTJZDtxWXfLiTFd7pKEwyuV8ZnkUNkFoqqt8Qx4WvHN1DA",
- "notes_more": "- Your own player tags can now have a colour and a moving effect (rainbow, blink, pulse and more)\n- New \"Block flagged players\" button: block everyone you tagged Avoid/Watch, or everyone the public lists mark as malicious, crasher and so on (you pick, and confirm the count first)",
- "sig_more": "EK824_FIWmkbbD4K1GDuHEJZKnzOWvI6cmgrGaAlJ-692BVuSFR_uDgvNDBsJvRvj6ZDiakFljS0O5GN3klNBg"
+ "version": "2026.12.23.0555",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.23.0555/Ruby-Setup.exe",
+ "sha256": "5c3a9b50ddde286b8695e62a8098e54add545805880d5fc4cd8ac9e3fa0d7b0e",
+ "size": 91863092,
+ "notes": "- Ruby's voice (animal chatter too) no longer reads a whole message again when you correct or add to it, only the new words\n- Ruby's voice no longer says words the word filter hides\n- Remote link: friends only see the reply to their own message\n- \"Block flagged players\" skips your VRChat friends and anyone you tagged Friendly",
+ "sig": "J2sGgxZuf8E0Z8H2IA-Rn4ZtcYM2uIQgmIczMNa0AJqoDMsbgIAEJbpU4EHuZYGdqmpYClL4w2iRB3ObEbzDAw",
+ "notes_more": "- Problem reports leave out Remote link messages, held Twitch messages and AI follow-up questions too\n- The chatbox no longer stops for good after a few small errors spread over a long session\n- Cleaner chatbox text: no more \"mine x2 is red\", stray full stops or capitals in the middle of a sentence\n- \"Really, really good\" stays as you said it; \"meow x4\" and \"no x3\" still count\n- Fewer sound tags: (gargling), (stomach growling), (beatboxing), (howling), (hissing) and (knocking) are gone\n- A cough or sneeze shows as (coughing) or (sneezing), not as (laughing) or a made-up word\n- Long sentences show up a little sooner\n- Lines like \"How are you?\" show up sooner\n- With your language set to English, made-up lines in other languages are dropped more often\n- A better speech model: fewer wrong words in noise, and faster. Ruby downloads it once (about 675 MB), then removes the old one\n- Mumbled lines the speech model made up are dropped more often\n- Longer AI answers are read aloud sooner: the voice starts with the first sentence\n- Puzzles and \"think hard\" are answered in about half the time or less, and more puzzles are recognised",
+ "sig_more": "NGhHkPPQFF3bNsCa1bN2gzlpF1idnuPtxyXzxfICY4bm5desdPrHWTLHJHkD8W1wQ_vmMxXRP7ieEKUjt8BMCg"
 }
