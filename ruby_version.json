@@ -1,10 +1,10 @@
 {
- "version": "2026.12.23.2120",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.23.2120/Ruby-Setup.exe",
- "sha256": "2ec40b8fe925ccf7c927df12d595c56f150a255ca7291de8f9e9fdaea1c0962e",
- "size": 92097318,
- "notes": "- Read aloud voices, animal chatter too, start speaking sooner\n- Music, volume and Translate this answer quicker, and the online and Kokoro voices start talking sooner\n- Switch parts of Ruby on or off, or change the speech model, while it's running: no Stop and Start\n- Safer: your Spotify sign-in is saved locked, and problem reports leave out Remote links",
- "sig": "8V3M15X7R7y5kjK8ZfX0uM6iQfKe_XJYpjeYmtOpzVravJhIAVXEjco5b-Axg8HlPir3a8Jc1sJps4qJADZSCQ",
- "notes_more": "- Share my version also says which speech model you have\n- Settings shows which speech model you have, under Speech model\n- The opening screen moves smoothly, also while a game keeps the PC busy\n- The opening screen expands into Ruby's window in one smooth movement",
- "sig_more": "aSUfLLRrHiTEvQxVi7HutSYfDm66rQyKd3M-IjkQrryIIB4oZCTw5dKeRuVL990BiorM_Ss9K7NoH367PdI5DA"
+ "version": "2026.12.24.0913",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.24.0913/Ruby-Setup.exe",
+ "sha256": "8bef2322dbfdb71f628e7dd28686775194ec0b3b46cca7d99bc57d148ebfca7a",
+ "size": 92764755,
+ "notes": "- With Read aloud on, your words reach the chatbox sooner\n- Ruby understands 'meow' much more often\n- The AI's first answer after a break comes a little sooner\n- Small numbers show as digits too: say 'three', get 3\n- What you say is written shorter: 21st, 2.5 hours, 10/10, 6pm, 4K, AFK\n- Ruby draws almost nothing while a game covers its window",
+ "sig": "yMSgfb0BrZpTpZCsCdi0xKLq0pQhiCVr_tMphNMfE9F7lmrgRlK5u3T7DkGQMAeD4i6yP4gNxLJUqRF_v6JXDQ",
+ "notes_more": "- Saying two similar sentences in a row no longer wipes the first one\n- Quick answers without the AI: 20% off 60, 6 foot 2 in cm, how long until 5 pm, rock paper scissors\n- New for music: skip 3 songs, skip ahead 30 seconds, add this song to a playlist, stop the music in 10 minutes\n- Ask who's online, say captions on or off, or ask what can you do\n- Search finds tools and pages too, and understands more words\n- A mic you plug in shows up without reopening Ruby\n- The SteamVR panel can start Ruby again after an error\n- Updates are safer, and Ruby says when it couldn't check for one\n- If your headset's mic drops out, Ruby goes back to it when it returns, and the voice stays in VRChat\n- Put your headset on after Start: Ruby moves to its mic by itself\n- Other languages keep their real words, and nine more to pick from\n- Translating shows your own words too, and works for typed lines\n- Setup asks your language, downloads while you answer, and really checks VRChat\n- Ruby tells you when another chatbox app is open too\n- PCs with little memory get the better speech model too\n- Read aloud speaks translations with a voice of that language",
+ "sig_more": "dKq2WG_H18jxBtEXlVyliB5UHjHu9KHExRA7R6vF6e1uYzVN9ewLyAdh9zOtT_xPcxH5LNAccmZOJLYgzqhPDg"
 }
