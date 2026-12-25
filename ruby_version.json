@@ -1,10 +1,10 @@
 {
- "version": "2026.12.24.2233",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.24.2233/Ruby-Setup.exe",
- "sha256": "567d199ca031a3c532574b63aed44f13883379d06c632160dc215d42fd478a88",
- "size": 93481507,
- "notes": "- Home and the running page look more sci-fi: a voice gauge around the ruby, and each panel says if its part is ready\n- A glitch of tiny letters runs up the ruby, all over it while you talk, and black and red is now red all over\n- Tag a whole VRChat group: the tag shows on everyone here who is in it\n- After blocking, Ruby names the friends it skipped",
- "sig": "0TDwWVp3SQaJjUBWeBlU3LX3ymTrAZ13FxXQS3MaFqrTlwfJXDt7RKiXs1H7jd--QmRZjDDbNE2W61ouw6FnBA",
- "notes_more": "- Player tags > Your friends: your VRChat friends and their tags, tagged ones first\n- Voicemeeter setups Ruby saved are found again after its folder was moved, and the old \"Saybox\" ones no longer show\n- ELIXR's group tags are in Player tags too\n- Click a group's name to see the group, and find people who just left under Left recently\n- Long lists stay clean when you scroll fast\n- Tagged players are sorted into Ruby's own short list of categories, for looking and for blocking\n- \"Read out loud off\" works too, and talking over the voice no longer stops Ruby\n- When Ruby stops because of an error, its window says so clearly, and the ruby stays\n- Change almost any setting by voice: \"Ruby, live words off\", \"Ruby, color theme white\", \"Ruby, voice speed 20\"\n- See and change your own tags: you're on top of Your friends in Player tags\n- Cleaner pages: everything lines up, there are fewer settings to look at, and Search still finds the rest\n- Pages open all at once\n- Home's Last run panel shows when it was, how long, and if anything went wrong\n- Page titles glitch again, as a page opens and now and then after",
- "sig_more": "myky1F4ujs4Syp5foImYum7ZMNlQDltJgq4FgDefO6ug0JH2e5jywwgWVreEQjmROdnLV5fO_1QGRWsnfooIAw"
+ "version": "2026.12.25.0333",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.25.0333/Ruby-Setup.exe",
+ "sha256": "03d3f23961bd7109dbe979c27d01787ee36f172f7ec5414c94026ac3f0fa1bbe",
+ "size": 93628168,
+ "notes": "- Click a group's name to see the group, and find people who just left under Not here any more\n- Hype trains: with VRChat closed, Join starts your normal VRChat right there\n- Hype trains: Make mine turns an extra window into your normal VRChat, and Auto open pauses when VRChat's anti-cheat closes one\n- While VRChat is still loading, Home says so instead of telling you to turn OSC on",
+ "sig": "oCvZ5BhCSrHwGmxJAjoinOij78sQ5SsRUFYeFmcqapMwY-Vb_WzZh352l4qNN6j2K4lNpWsE8-KKq4TV6mklAA",
+ "notes_more": "- The sidebar has its dividers back\n- Player tags have their own tab under VRChat\n- People you tag are sorted into the categories by your tag's words, on the Block screen too\n- Hype trains: Auto join keeps going after VRChat says slow down, and extra windows close after their train even with the watch off\n- Your own VRChat is no longer mistaken for an extra window when you start it while one is opening\n- Player tag lists update even when GitHub's file server is busy",
+ "sig_more": "YRAkT4VxmIX2zVv-l-qRK0W90pe6TSSzW3X-al-Mir-TPO8zv33ZBLI0dU17O6dIwDRh-eHeGV-wpp_8kZGOCw"
 }
