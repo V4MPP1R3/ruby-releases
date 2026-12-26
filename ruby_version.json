@@ -1,10 +1,10 @@
 {
- "version": "2026.12.25.0333",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.25.0333/Ruby-Setup.exe",
- "sha256": "03d3f23961bd7109dbe979c27d01787ee36f172f7ec5414c94026ac3f0fa1bbe",
- "size": 93628168,
- "notes": "- Click a group's name to see the group, and find people who just left under Not here any more\n- Hype trains: with VRChat closed, Join starts your normal VRChat right there\n- Hype trains: Make mine turns an extra window into your normal VRChat, and Auto open pauses when VRChat's anti-cheat closes one\n- While VRChat is still loading, Home says so instead of telling you to turn OSC on",
- "sig": "oCvZ5BhCSrHwGmxJAjoinOij78sQ5SsRUFYeFmcqapMwY-Vb_WzZh352l4qNN6j2K4lNpWsE8-KKq4TV6mklAA",
- "notes_more": "- The sidebar has its dividers back\n- Player tags have their own tab under VRChat\n- People you tag are sorted into the categories by your tag's words, on the Block screen too\n- Hype trains: Auto join keeps going after VRChat says slow down, and extra windows close after their train even with the watch off\n- Your own VRChat is no longer mistaken for an extra window when you start it while one is opening\n- Player tag lists update even when GitHub's file server is busy",
- "sig_more": "YRAkT4VxmIX2zVv-l-qRK0W90pe6TSSzW3X-al-Mir-TPO8zv33ZBLI0dU17O6dIwDRh-eHeGV-wpp_8kZGOCw"
+ "version": "2026.12.25.2140",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.25.2140/Ruby-Setup.exe",
+ "sha256": "66f93b7194cf47b7848ae9dbc7bef19e1bb7bf7cfa7b29bd318153d649ffe053",
+ "size": 94314487,
+ "notes": "- Small updates go in by themselves while Ruby is open, when nobody is talking\n- Animal chatter gets its sounds by itself the first time you pick it; Ruby's own letter sounds and the buttons for it are gone\n- Window sounds is now one switch, UI sounds: the soft notes, on or off\n- Pressing Test voice again while it plays no longer closes Ruby\n- Show how I talk now works for steady voices too",
+ "sig": "G__FbMVsrxq2-AtlPrVEWE7fFsOtouVPd55vLUx5l_cpyc4SDVzh0C77I0sVnjIgTud_w1ba2IzQ5DxPxjb-Dw",
+ "notes_more": "- Messages always start with a capital letter\n- Fewer mix-ups of 'for' and 4, 'to' or 'too' and 2, and a new line no longer changes the one before\n- Show how I talk: loud words, shocked questions and excitement show on more mics, and ~ only when you really sing\n- New, off by default: Settings > VR moves. Teleport, dash, glide and orbit in VR with your controllers\n- VR moves: glide goes up and down where your hand points, and the teleport reaches further (Settings > VR teleport range)\n- VR moves: save spots and go back to them, or record a path and ride it (in Ruby's SteamVR panel, or say 'save spot')\n- VR moves: grapple hook, web swing, rocket hands, wall run and standing on walls and roofs (say the name after Ruby's, or press Move on Ruby's SteamVR panel)\n- VR moves: wall run leans you away from the wall, and the web swing tips you with it\n- VR moves: swing with a web from each hand, and tap in the air to zip\n- VR moves: pull your hand in to reel in the web, or shoot both webs, lean back and let go to launch\n- VR moves: you land exactly on the floor",
+ "sig_more": "8YJM5CSnTG7dOy67X6vDXd6re22EANOPXvXjGGngW9ITV1GNnSvpYjSQLnyFDJNYBUsMhVEvVhW4tSBVckFYCA"
 }
