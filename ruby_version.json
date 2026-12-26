@@ -1,10 +1,10 @@
 {
- "version": "2026.12.26.0501",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.26.0501/Ruby-Setup.exe",
- "sha256": "f07f557418a79d871b0c4a0984d897c1c02397019c51f675eb3cd6f349a11932",
- "size": 94432005,
- "notes": "- VR moves: parkour, climb walls, catch edges, hop onto or over things and jump off walls\n- While running, your words show over the ruby, with more room for what you said\n- Commands only: say commands with nothing going to the chatbox. A button while running, or say \"Ruby, commands only\" and \"Ruby, commands only off\"",
- "sig": "N_EMGiXYeIo0oI1jzMJ7AP7G6DK9U1fW40Rv3rCSxdGhLif9TMs5dVz9DYu8aViGEKCxN-XHTGd3Fb4PWEboAw",
- "notes_more": "- You said now tells you why a command didn't work, like a missing name, a sign-in or something switched off",
- "sig_more": "XqyuYyiXdBXO0Lvho537O2taKzWFs63u35oK-HHucvbirTKnP3SpbESnb59pZ3qEapWxVV6qwX-kmbuTolkYCA"
+ "version": "2026.12.26.0549",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.26.0549/Ruby-Setup.exe",
+ "sha256": "f2f43772dd22b0629164fcca1974b5b4caff9c998b340228455216d2cfd22c84",
+ "size": 94552526,
+ "notes": "- If you never gave the AI a name, \"AI, surfaces\" works too, not only \"hey AI, surfaces\"\n- VR moves tell you why they can't work: no wall sensor on your avatar, OSC off, SteamVR not running\n- VR moves: wall run goes round corners and past doors, gets faster, and runs up when you look up\n- Say \"quotations hello quotations\" to put quote marks round the words",
+ "sig": "8z8ZDxkMrg9hsuKA1NJJxHDG1x48TILN5378_33XSopasyVQWhXD3xNmNr2tWitMWIZNwvoESiQARxFF4maPAA",
+ "notes_more": "- VR moves say by name what they did, like \"Surfaces. Hold right, aim at a wall or roof, let go\"\n- Fixed: Surfaces and other wall moves sometimes only pointed at the floor\n- Fixed: landing on a wall was sometimes refused with \"SteamVR won't tilt you\"\n- VR moves: spider walk, hold a button and walk up walls, along ceilings and over roofs",
+ "sig_more": "PE3hFdGOfQpSggwpqwokeGjQtn5-KrTqcPUMR5L_YnHdiBreHzxhRFVF5FgWIPTedoGi5ABOqrgLJ935j8y-DQ"
 }
