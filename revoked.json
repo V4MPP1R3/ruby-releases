@@ -1,12 +1,12 @@
 {
  "v": 1,
- "updated": "2026-12-26T13:52:00Z",
+ "updated": "2026-12-26T16:22:41Z",
  "revoked": [
   "05dc72a5",
   "57d55fd4",
   "7af6fef0"
  ],
- "sig": "2Du07LpTUv1ksMmGHbEGVsJHRCWt-HrAjRqUQVYtkP0RdQApEiKooExUFvBd4aboJxWfMkJXHhURxxUk8uiMBQ",
+ "sig": "SUYogjrjTiKbplbnqOCaKAIXhCSZAJogisk097lmBMjYs1HVqttyL86fo1p_hjg9F3Apxlg6Okq2yBrPj8RWAg",
  "ends": {
   "043be8ba": "2026-12-05T08:06Z",
   "5662e5cc": "2026-11-16T23:41Z",
@@ -17,16 +17,16 @@
   "cac5719c": "2026-11-16T00:41Z",
   "e13d6add": "2026-12-28T08:18Z"
  },
- "ends_sig": "SOYCJi8-IaFjA0bzNLoUIePPwZ6Ok0rKyJBZshEIGNzIcwuwbA5HfjHN3S0Y64y7j0N2aZlYg_PbOjRsN87pBQ",
+ "ends_sig": "DFUJr4kDEX4M0QKV35Q2I-6ntoJvMeotbscJD6ny8wpDpyitZHGt8bfGs3zjhcClWAKXu4jrSeabXiTEOz0CAg",
  "names": {
   "e13d6add": "fdvkB7-gotPfvAXE"
  },
- "names_sig": "8vcgDazzwYHrPfQ1HOtPsQp2bX8WkRO71-Vj0NGvOrenPiWX-ioLIGJ8xR6NzRzYBHS5bFEnlpcSo7BgWVBeDg",
+ "names_sig": "nAlSpoztmoeTX7QZCgQ7v3scWRa4mDgkhIWliT3D1oOfN8ZBRK2TsCVVD9hyjU4sWXSmzcx-5RDeTDu2nj9kCw",
  "keys": {
-  "e13d6add": "5AdGkpNWXlgMxKnFm8Eua6anMs_d_uNYECQKO0tfMC2d290ntpHW9pDd.11SVsHEhc3tJ2f2EaWbSnEGjj1Oso8dX7TE8cfCTouwzxoIXgh3QqPDY.JMnSA3soZyzHuaV6XGJ0xKfj9nRoqNfZx_i8onE5xwxI2Cqszc23019e",
-  "9416ce21": "lOxNuEtReTefyV-ZP1CpaTRbA613f8wQzVAh5x7RJE9UMoxNg5hgCCda",
-  "5b9aa134": "_Nq87GCQF7Za75nrlV8oCP-3Y01pIHuJ3VzqY85Na0PYCr55e8LbvVro",
-  "b9e7909d": "IqKzC0tmMKzWgb5uqep1YicJN3AfdkP4G9OPdQk2_s9rqnf3GR3xoij5"
+  "e13d6add": "sfGVrzvSmRNfsbBIjuxzHmvSxNsNqO74vZV4JsN_YMyPL7w5uomyLZ1k.RvMON-pGSv-XqAPbGS69BJ486LVrMZCfGy8YOKWiUiKiFrxO-nJ3HMb-.1bxXg88FA9HwQAyfVPZRCTsvzxTVa19XSKzw2gpmwdFGiAh73fPJ5YBn",
+  "9416ce21": "V6_p3c9Nbv_-WuC8-PZuXUEhqjpGxJ8D7J2Cr5-mUb6poKQ2hNfaeDmm",
+  "5b9aa134": "G76vRRdEXNz-yHrfNEJnmIljiuIc3z7bJ34ja2QLUz7_T-dtV-eis9He",
+  "b9e7909d": "FcoOD4ke2Z1vMBBdXYmRg_8AEMSnVAp_o3YZ-ttjEA8KsinjrlVdxYCi"
  },
- "keys_sig": "kYze4ITTx3ujA7fxpGGFDTeb3H_WoUA3DstsWCjU7js7ucr9cOjzQRRmGLn4JuIYMYbC0CEC7p3pyjJZCkIbBQ"
+ "keys_sig": "0Cux9w3CK9xGI5Js9V845pv6uGR5AapHcgcMl2MTkk1Vy_cvD1De5ITeNWDmfPzEotyHJe7lRKJuWibIuvJ5BA"
 }
