@@ -1,10 +1,10 @@
 {
- "version": "2026.12.26.0549",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.26.0549/Ruby-Setup.exe",
- "sha256": "f2f43772dd22b0629164fcca1974b5b4caff9c998b340228455216d2cfd22c84",
- "size": 94552526,
- "notes": "- If you never gave the AI a name, \"AI, surfaces\" works too, not only \"hey AI, surfaces\"\n- VR moves tell you why they can't work: no wall sensor on your avatar, OSC off, SteamVR not running\n- VR moves: wall run goes round corners and past doors, gets faster, and runs up when you look up\n- Say \"quotations hello quotations\" to put quote marks round the words",
- "sig": "8z8ZDxkMrg9hsuKA1NJJxHDG1x48TILN5378_33XSopasyVQWhXD3xNmNr2tWitMWIZNwvoESiQARxFF4maPAA",
- "notes_more": "- VR moves say by name what they did, like \"Surfaces. Hold right, aim at a wall or roof, let go\"\n- Fixed: Surfaces and other wall moves sometimes only pointed at the floor\n- Fixed: landing on a wall was sometimes refused with \"SteamVR won't tilt you\"\n- VR moves: spider walk, hold a button and walk up walls, along ceilings and over roofs",
- "sig_more": "PE3hFdGOfQpSggwpqwokeGjQtn5-KrTqcPUMR5L_YnHdiBreHzxhRFVF5FgWIPTedoGi5ABOqrgLJ935j8y-DQ"
+ "version": "2026.12.26.0819",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.26.0819/Ruby-Setup.exe",
+ "sha256": "0d1c18b9423d8229fdb6ac375a4d8b12baa956b7bcc899d5649ede363a7d8796",
+ "size": 94569828,
+ "notes": "- Fixed: VR moves could stay cut off from SteamVR after an update until you reopened Ruby. It connects again by itself now\n- Height works the same in meters and feet: \"1 meter 80\", \"5 foot 6\", \"5.5 feet\", \"one and a half meters\", \"height 70 inches\"\n- \"Duck on\" tells you what's missing when it can't lower your music yet",
+ "sig": "wpCPxDjHFt1IK3H_TN7tenGCs5ckXJFaNNTQoaW85JnV510UEFAPWahSkBFLWmqHFaV3NbpoNtxTNO1pUqB8AA",
+ "notes_more": "- Pick which Voicemeeter input gets quieter while you talk: Sounds > Music > What gets lowered. Works with any app, no \"share music\" needed\n- Chatbox styles are now \"cat speak\", \"pirate speak\", \"normal speak\" and so on, in place of \"cat mode\" or \"uwu on\"\n- The soundboard has its own output: Soundboard > Soundboard output. Leave it and sounds play where Read aloud does, as before\n- Every voice command was checked so no two share the same words: \"sound 50\" sets the volume, \"play trivia\" starts trivia, \"go to a random world from my favorites\" goes to a world. The Commands page now lists spider walk and commands only\n- Saved outfits now keep the clothes on newer avatars (Dusty's necklace was left out). Save the outfit once more to fix an old one",
+ "sig_more": "9Ly4DmPNld-G65AhKmnAcN8xmuzv7eQxbsRjDvIUdoPXswdzSP71mGQkj0PHYGcR2QF82spafCwseVKgoTwyCg"
 }
