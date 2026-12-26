@@ -1,8 +1,10 @@
 {
- "version": "2026.12.26.0010",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.26.0010/Ruby-Setup.exe",
- "sha256": "112c019b73c90a597557e7cf4c8cf6b88befcd386bc0d0a2c59964c0cf82b192",
- "size": 94339457,
- "notes": "- Ruby now updates itself as it opens, before the window shows\n- The licence key screen is clearer, with a Paste button\n- Share my version also sends a random number for this install",
- "sig": "P9n4O-nI50zduD1kZN9Y93Hd9JiB0QWCRw1UXvGs8E7tGvPCHsaNebU_laVYmIrAm-nOma0_HIHt4BA5rRM0Cw"
+ "version": "2026.12.26.0501",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.26.0501/Ruby-Setup.exe",
+ "sha256": "f07f557418a79d871b0c4a0984d897c1c02397019c51f675eb3cd6f349a11932",
+ "size": 94432005,
+ "notes": "- VR moves: parkour, climb walls, catch edges, hop onto or over things and jump off walls\n- While running, your words show over the ruby, with more room for what you said\n- Commands only: say commands with nothing going to the chatbox. A button while running, or say \"Ruby, commands only\" and \"Ruby, commands only off\"",
+ "sig": "N_EMGiXYeIo0oI1jzMJ7AP7G6DK9U1fW40Rv3rCSxdGhLif9TMs5dVz9DYu8aViGEKCxN-XHTGd3Fb4PWEboAw",
+ "notes_more": "- You said now tells you why a command didn't work, like a missing name, a sign-in or something switched off",
+ "sig_more": "XqyuYyiXdBXO0Lvho537O2taKzWFs63u35oK-HHucvbirTKnP3SpbESnb59pZ3qEapWxVV6qwX-kmbuTolkYCA"
 }
