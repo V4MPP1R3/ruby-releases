@@ -1,8 +1,8 @@
 {
- "version": "2026.12.28.0426",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0426/Ruby-Setup.exe",
- "sha256": "f2575f1a85effc35066535aa0e1fe470f037f86a920347de66e0f8f4969e253e",
- "size": 94864392,
- "notes": "- Ruby tells you when two VRChats are open, since only the first one can hear it",
- "sig": "pr6oSZWXkPZM8JquGIhqqBW6f_rSF-Yuku4JerJKv_4BCCLqZt5FjbkgmrSmYncILzK18LqL6OreljfYjyj_BQ"
+ "version": "2026.12.28.0444",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0444/Ruby-Setup.exe",
+ "sha256": "911aac7b8262dd3bc0651c77c94d0b3bc6b2b74eb242234031e64aef54766521",
+ "size": 94915103,
+ "notes": "- With VR moves on, Ruby changes one file in OVR Advanced Settings (once it's closed), so dragging and resetting work together with Ruby's moves. Undo it any time: Settings > OVR link off",
+ "sig": "aqKWTE94tbbJhfIVypqCUunikI6fk2YudvpBPDVEj2nFUj6HKw9mgWuzxuJjHMI4UxhHZ0aN8-L8-JjiV0t5DA"
 }
