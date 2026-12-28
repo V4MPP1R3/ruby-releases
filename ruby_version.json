@@ -1,8 +1,10 @@
 {
- "version": "2026.12.28.0053",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0053/Ruby-Setup.exe",
- "sha256": "c6ef8e8a8058cd8e32556e7e157917ac0ee33897b5dc89014cd66850219110e5",
- "size": 94703357,
- "notes": "- Spider walk: smoother round corners and over edges, for avatars with the new wall sensor\n- Wall run turns corners sooner and more smoothly, and climbing finds the top of a wall while you look up, for avatars with the new wall sensor\n- Using OVR Advanced Settings and VR moves in turns no longer throws you back and forth\n- \"Reset position\" now resets OVR Advanced Settings too",
- "sig": "7ruYOKcMoFrHkLe0tQQyb0CYG6nZZsgRq4xNW0Ec_BrV_90UT-TCWQ7_DtmwHHNC2OJXT09lVKCG__HhcnPOBA"
+ "version": "2026.12.28.0157",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0157/Ruby-Setup.exe",
+ "sha256": "634bb91cca7ff81840cd61bf73bd8eaf60eefc73a5b8bdb245d3c7be28c23398",
+ "size": 94740864,
+ "notes": "- Pausing Ruby no longer shows as a problem under Last run\n- Ruby holds a real conversation: it answers what you said, whatever its personality, and doesn't look up things you only remarked\n- VR commands Ruby misheard, like \"resent me\" for \"reset me\", now work instead of getting an AI answer",
+ "sig": "UJmEsg3AbUQ4bOOXOzA6v__KyzVqkjCf6FqNpYUzbQv5VWaKN7PHSY6KqpAZ_zTy5_tjFS9EMA5M7AxcB_qQDg",
+ "notes_more": "- VR moves: tap both main buttons for the next move, or give each move its own button (Settings > VR move buttons)\n- When your key gets more time, an open Ruby notices by itself: no need to close and open it\n- VR moves: OVR Advanced Settings' reset takes you all the way back in one press\n- Opening Ruby again after minimizing it no longer flickers",
+ "sig_more": "ynsTRaBzCDHrdBgM1JhtZMeE4RQf8yM-Mnaj1Rurh1t4HTjz8Ce1kbuqtozfIM8_kzIztFKhJN9U5iPDHUnkDQ"
 }
