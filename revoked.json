@@ -1,12 +1,12 @@
 {
  "v": 1,
- "updated": "2026-12-26T16:22:41Z",
+ "updated": "2026-12-28T08:17:48Z",
  "revoked": [
   "05dc72a5",
   "57d55fd4",
   "7af6fef0"
  ],
- "sig": "SUYogjrjTiKbplbnqOCaKAIXhCSZAJogisk097lmBMjYs1HVqttyL86fo1p_hjg9F3Apxlg6Okq2yBrPj8RWAg",
+ "sig": "zhO6Oxs_tNxNF7mBxg9EAD-qXOCqfQX7KIV4XUmzYO3WHdEXTl2RKvbq_DPSrG57f-HM3Un8HKZBHVEfqUq2Dw",
  "ends": {
   "043be8ba": "2026-12-05T08:06Z",
   "5662e5cc": "2026-11-16T23:41Z",
@@ -15,18 +15,18 @@
   "b9e7909d": "2027-01-09T11:55Z",
   "c08d82a2": "2026-12-05T08:06Z",
   "cac5719c": "2026-11-16T00:41Z",
-  "e13d6add": "2026-12-28T08:18Z"
+  "e13d6add": "2027-01-02T08:17Z"
  },
- "ends_sig": "DFUJr4kDEX4M0QKV35Q2I-6ntoJvMeotbscJD6ny8wpDpyitZHGt8bfGs3zjhcClWAKXu4jrSeabXiTEOz0CAg",
+ "ends_sig": "_2tD38CVudM2A8OnFQwoIG1lfRNY6sFh0Io4FH5Sf_Ze7EIr4D5a6Pn8FqTZBe970iQJo2UCYHxWKb2zk-7UAQ",
  "names": {
   "e13d6add": "fdvkB7-gotPfvAXE"
  },
- "names_sig": "nAlSpoztmoeTX7QZCgQ7v3scWRa4mDgkhIWliT3D1oOfN8ZBRK2TsCVVD9hyjU4sWXSmzcx-5RDeTDu2nj9kCw",
+ "names_sig": "FXdlQIG1j7CQKkBtPJLJ5-hv9oyeIexWBaMUIDBgYksn_JSyQ0jKGqT3izxnqGr_bPvU-4lEoYPnR_lyXYSmCA",
  "keys": {
-  "e13d6add": "sfGVrzvSmRNfsbBIjuxzHmvSxNsNqO74vZV4JsN_YMyPL7w5uomyLZ1k.RvMON-pGSv-XqAPbGS69BJ486LVrMZCfGy8YOKWiUiKiFrxO-nJ3HMb-.1bxXg88FA9HwQAyfVPZRCTsvzxTVa19XSKzw2gpmwdFGiAh73fPJ5YBn",
-  "9416ce21": "V6_p3c9Nbv_-WuC8-PZuXUEhqjpGxJ8D7J2Cr5-mUb6poKQ2hNfaeDmm",
-  "5b9aa134": "G76vRRdEXNz-yHrfNEJnmIljiuIc3z7bJ34ja2QLUz7_T-dtV-eis9He",
-  "b9e7909d": "FcoOD4ke2Z1vMBBdXYmRg_8AEMSnVAp_o3YZ-ttjEA8KsinjrlVdxYCi"
+  "e13d6add": "nYcl3nGov5RbyEME_P2bLYHw24BfbvaOui9fCeMsL73ACBmuucTIsAIS.43SaBE2Fwic4Zyh0TaeW8QhZbbpLeAyK-fTv2i04iHaMxKyBos24KsWD.PIOBTBDCyntaDSVJU6ZzFBkbrHO8rx3o2vL0PZC_ZozfQB18F6X9xYr3",
+  "9416ce21": "b9ls2RTiJQy-r8aSvGCCyxniM6v0Gw-y0-PdS6QfholtzRLtM9aaTwhV",
+  "5b9aa134": "qd5IF9ZzCMQKt2bcQe4UVdHnc4LIFk15VBkXyXd9ZG0wv0WQnIj-x2bG",
+  "b9e7909d": "Iw4jNRtb2our-YOctVrLLwkq-5DvmEP5Yd7BbvBjNQKkApixdbtEbL_J"
  },
- "keys_sig": "0Cux9w3CK9xGI5Js9V845pv6uGR5AapHcgcMl2MTkk1Vy_cvD1De5ITeNWDmfPzEotyHJe7lRKJuWibIuvJ5BA"
+ "keys_sig": "8j1wBaJQLcfjcIaIERvIejGfreYAFYIOGdgTYBtURS2f15yd-dbbnifeVmVVYzB471sQ3TFz16P_wUCwYhnDBQ"
 }
