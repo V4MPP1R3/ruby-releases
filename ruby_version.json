@@ -1,8 +1,8 @@
 {
- "version": "2026.12.28.0444",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0444/Ruby-Setup.exe",
- "sha256": "911aac7b8262dd3bc0651c77c94d0b3bc6b2b74eb242234031e64aef54766521",
- "size": 94915103,
- "notes": "- With VR moves on, Ruby changes one file in OVR Advanced Settings (once it's closed), so dragging and resetting work together with Ruby's moves. Undo it any time: Settings > OVR link off",
- "sig": "aqKWTE94tbbJhfIVypqCUunikI6fk2YudvpBPDVEj2nFUj6HKw9mgWuzxuJjHMI4UxhHZ0aN8-L8-JjiV0t5DA"
+ "version": "2026.12.28.1515",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.1515/Ruby-Setup.exe",
+ "sha256": "cf5f8248b9aa8a2603832db61a2b3eef11014c58090563894b150321a0c55c0e",
+ "size": 94919102,
+ "notes": "- Ruby no longer updates itself while you're on a wall or in the air with VR moves\n- VR move buttons work sooner when SteamVR isn't ready for them yet right after Ruby opens",
+ "sig": "Lg8hTehw-NA-lKOI3XokEwCFeIfVxpHHaKVx7ORWvHSw6TAr0paH7NBsB70j_bcb2Zv4jb8m4idD4yMUblfvAA"
 }
