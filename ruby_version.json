@@ -1,10 +1,8 @@
 {
- "version": "2026.12.28.0157",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0157/Ruby-Setup.exe",
- "sha256": "634bb91cca7ff81840cd61bf73bd8eaf60eefc73a5b8bdb245d3c7be28c23398",
- "size": 94740864,
- "notes": "- Pausing Ruby no longer shows as a problem under Last run\n- Ruby holds a real conversation: it answers what you said, whatever its personality, and doesn't look up things you only remarked\n- VR commands Ruby misheard, like \"resent me\" for \"reset me\", now work instead of getting an AI answer",
- "sig": "UJmEsg3AbUQ4bOOXOzA6v__KyzVqkjCf6FqNpYUzbQv5VWaKN7PHSY6KqpAZ_zTy5_tjFS9EMA5M7AxcB_qQDg",
- "notes_more": "- VR moves: tap both main buttons for the next move, or give each move its own button (Settings > VR move buttons)\n- When your key gets more time, an open Ruby notices by itself: no need to close and open it\n- VR moves: OVR Advanced Settings' reset takes you all the way back in one press\n- Opening Ruby again after minimizing it no longer flickers",
- "sig_more": "ynsTRaBzCDHrdBgM1JhtZMeE4RQf8yM-Mnaj1Rurh1t4HTjz8Ce1kbuqtozfIM8_kzIztFKhJN9U5iPDHUnkDQ"
+ "version": "2026.12.28.0334",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0334/Ruby-Setup.exe",
+ "sha256": "1f903bacd69d65fd77cb82b05a7c567e31c286b55ded1dec3d422e4e9c3bbe11",
+ "size": 94853197,
+ "notes": "- Ask Ruby about itself: \"are VR moves on?\", \"how do I turn them on?\", \"what does live words do?\", \"how do I join a friend?\"\n- Remote link: the AI treats whoever uses it as someone new, and knows nothing about you there",
+ "sig": "tfHTnMFXwJ8wOmJoRoDj2m3vfWgy4zWClYir5QxYpi573MJjBxES8TSQvBFhKSk06Gb60EhooDOSNOyO7nwvAw"
 }
