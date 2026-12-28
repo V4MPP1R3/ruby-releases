@@ -1,12 +1,12 @@
 {
  "v": 1,
- "updated": "2026-12-28T08:55:45Z",
+ "updated": "2026-12-28T09:59:59Z",
  "revoked": [
   "05dc72a5",
   "57d55fd4",
   "7af6fef0"
  ],
- "sig": "TgKjb03KP9sOZjSPwj0yDgugJcp5yRC24XloyIL2MgKuupm_YZc0WZSP9sJ-PYsk-6WC6FUqT2P2OTpk-J3rAA",
+ "sig": "jATcLqrYI-SXo2xTguEubALjM9KVTi2b6v9DY0LL-8k-rLFLWoaEPsoNScoipp017G0ORQRgEmqu4R2fX4-3Cg",
  "ends": {
   "043be8ba": "2026-12-05T08:06Z",
   "5662e5cc": "2026-11-16T23:41Z",
@@ -17,16 +17,16 @@
   "cac5719c": "2026-11-16T00:41Z",
   "e13d6add": "2027-01-02T08:17Z"
  },
- "ends_sig": "IK75HxMQ7oxX2r2n05qU7CTSQN_u__8kVSWcMfqjNSSIRUaV634dmQ4z7XHXOUWHx5IfwxhDk-Qv31S-r7tkAw",
+ "ends_sig": "zGQhdH33HHS2tuxS_swNF0vdDdKKRPmm96zBlafWwd4bxR_jrnlF3QzspP9MwsLk_7PtKsv0GJU6YOdgvcGxDw",
  "names": {
   "e13d6add": "fdvkB7-gotPfvAXE"
  },
- "names_sig": "oYi259zvLJb64AFIZTW1SEDxzi5F1zB6Ki9pE0pMQJ0f8I-h6BB7Je_SRkAGC5rp3F1AiWAWjIe3Hv5c2SGyBQ",
+ "names_sig": "A7dB4LeLksyg2k-Kt90CpfGpY4JEWuIgVZcHz_3Qsyi4Kz7KwtPX1QrTGZIEqc6sUAmoWrhH79Wk0pxF1XItBg",
  "keys": {
-  "e13d6add": "m9Ky9OJBsu2wmN7NhcVkh3k2Ajd56GSZe38ObD8BEdNFLgZxzlGbwp-Q.d0xMjHSVrYhO4_vn1QIQr5YSRIM3bXxh5LMgGPMHo2qZ0WE9RNPaSNQA.OwMaR2FiVGHFUPI9lz21sCtTccS-KrWHL2egvLR1-cCNXXJhpqAjiwuy",
-  "9416ce21": "S8eNthvQSoskpZJLB6aTDZMUePk_mNQsrj6YY91lXz_hwCAKZQzIw5Cp",
-  "5b9aa134": "e4TA7Bjdg0E7jL3pCSAELNM8FCYYlfRvrHlvMl531L-gXiIzb9eYCYVJ",
-  "b9e7909d": "1FjbFfIvVzHoq0wIFDMkjGAK7NU-M6YBVrEpEMpKEDELYGLII3go5ssE"
+  "e13d6add": "db47xivaDHs2FQ1lFNZ7-Pftir3tCwnvPKpPGKqfeVBwTQ661gSLsJjX.VoMOk8J9YofbJs-_-ypEpUaDXquO4KenbVXibLVICM3B0685mzL7o5N-.nVcXSvj9a9KVAwTkDo58IoAcM_rrvKGKMv3tPO5_Xr8Apupw3WYyDhQF",
+  "9416ce21": "9wAnuq_g2TNHS4LjDF_B-1hDxrd3QBQPc3BPeu3wZOZ1hVGrPDkgWMFr",
+  "5b9aa134": "3Z7749NnhEuK7kS5F0VU4oCJPdIZFjD0t5NUf3kYKMEFRh5tqYhHAnjs",
+  "b9e7909d": "vV40mzv5yHJQ1oNU_KYjmgpIALp3iXnyT403fS7ST3czGH_59ATyC_IB"
  },
- "keys_sig": "boKHp-VNb6PCgUhZH2EC2M1hFl5hz2-K9k3aSOlISHWfEyXYWMqy4rwcNT3vXQlhR8QXFdy_LGPkoeXbRvTgCw"
+ "keys_sig": "JoUfygfUAeT6KMN3zdyChNBX3CdmSPU8h_Bw4Yjdq23kMeJl0VXxZwRMn_YpprJX8WO_r-ERDZQ1Q5nVco5XDw"
 }
