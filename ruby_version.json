@@ -1,8 +1,8 @@
 {
- "version": "2026.12.28.0334",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0334/Ruby-Setup.exe",
- "sha256": "1f903bacd69d65fd77cb82b05a7c567e31c286b55ded1dec3d422e4e9c3bbe11",
- "size": 94853197,
- "notes": "- Ask Ruby about itself: \"are VR moves on?\", \"how do I turn them on?\", \"what does live words do?\", \"how do I join a friend?\"\n- Remote link: the AI treats whoever uses it as someone new, and knows nothing about you there",
- "sig": "tfHTnMFXwJ8wOmJoRoDj2m3vfWgy4zWClYir5QxYpi573MJjBxES8TSQvBFhKSk06Gb60EhooDOSNOyO7nwvAw"
+ "version": "2026.12.28.0426",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.28.0426/Ruby-Setup.exe",
+ "sha256": "f2575f1a85effc35066535aa0e1fe470f037f86a920347de66e0f8f4969e253e",
+ "size": 94864392,
+ "notes": "- Ruby tells you when two VRChats are open, since only the first one can hear it",
+ "sig": "pr6oSZWXkPZM8JquGIhqqBW6f_rSF-Yuku4JerJKv_4BCCLqZt5FjbkgmrSmYncILzK18LqL6OreljfYjyj_BQ"
 }
