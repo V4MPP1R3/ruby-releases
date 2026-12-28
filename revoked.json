@@ -1,12 +1,12 @@
 {
  "v": 1,
- "updated": "2026-12-28T11:37:20Z",
+ "updated": "2026-12-28T12:37:08Z",
  "revoked": [
   "05dc72a5",
   "57d55fd4",
   "7af6fef0"
  ],
- "sig": "HVPExKKtwxO5e23ZrWMMGgGWbcF6MbMA11L-iz2KKHSGhvltdSRp3V_00tV4P54o43bk0PBWhy13ZucY-Tu7Bg",
+ "sig": "GI2hC17nI-C-puJJcF8Iw4-CdtLZAO6uk_F-btmE-kTjFGqTBIgTcva5VZI1Tl8DG6S8revkHhNsh_ynaIBMBQ",
  "ends": {
   "043be8ba": "2026-12-05T08:06Z",
   "5662e5cc": "2026-11-16T23:41Z",
@@ -17,16 +17,16 @@
   "cac5719c": "2026-11-16T00:41Z",
   "e13d6add": "2027-01-02T08:17Z"
  },
- "ends_sig": "-SJaITirePovCGY6xVAubW9OfWzh_kG0SMpZdvjxrUsL_CH_Pw_llDKcDwInSay3Bw3R7CSYtLb6DgNsrK3GDQ",
+ "ends_sig": "f4KBKh6mGdBl02159z3aZh2NLEjtylkDz07CHSUmp605bl73EptWWzaMqqbdtZm6J9nU3mD4lkVLMySLZEDxAw",
  "names": {
   "e13d6add": "fdvkB7-gotPfvAXE"
  },
- "names_sig": "KPh4T6lF3iT5MbJYWY1T6UBE_R72_ep_LOQ0RE6FNV2fftD9oURGWB9j9yt6XR73uQzgzsiwcjk_9-uFZnoBAw",
+ "names_sig": "qFir3nDKI6kC1dogAQW8xTisdI1IM2hzpEolp5-nCNiWb0tdHzBTWckk9OXmatZvru62fH5Iq_6rTJtCnPdmAw",
  "keys": {
-  "e13d6add": "5UorX3S3MT5sufVGFSC8Jia8eaVVkyppZSVbzYuJHAWU37-o8fjZAkFY.-UX5GuU2B20vDFXxZBiz8nPwavqnQb4nZhU5G2KzkQIniQ9_2v-1VhO7.hLGbaHqL6mxQlu5lSjAw_BDGXeeRlCsEpiWFmkdhn6NQ39neRtUqJEyu",
-  "9416ce21": "vt6k-f9SOh_xjdpLm5bEommhmg4WfwgXVxNltYFGV4ecr4Vo88GK_4cX",
-  "5b9aa134": "dDz3hCq-a3fObdq2EoQG5QCfX6YcaZwS2GyAVTGGa9QvQIrKxsOeK2vQ",
-  "b9e7909d": "K0-G2tgwQY4Bcfc9zX3dwd7d0UuiCbA2Yy940BUIEbukEuY8P0DRgTP4"
+  "e13d6add": "HpYM5EyrnXgJeRBBJk2Ck_xXxAFmFL30Er9izXBZpQkkJxoZFELzCGU7.DAw79UBpqolOakWHLzNHVCDXCZNHH2B2hctQwzR6TBF3ajDMcvrOHwM5.Ubb66DjW_7oUY7r_YPz_Y6DNupeSnU6MOf8TtgHzS84K_endgELSknDx",
+  "9416ce21": "uvnQUa2fEvJXVMPuXMyX0xbDds0xuXHxpdnvc3s92t-ZJ40uAbjdYKam",
+  "5b9aa134": "OCR7NL7FJBulhWdYtYw-RGEFt_SA5wiPvXNDaQefUPsBGoRhOIPu9aNW",
+  "b9e7909d": "M7A3GnAniMytywQX4qgB2Wh4-7jZ1IxxJkmJFztka2rOjZEDRuor8yny"
  },
- "keys_sig": "mmK8Yh-P74ipWgQktgwK3q94VfIJTCljaz0VXoDxe4Tex6-9RMeSqUxfW31wiirPJyuvpj48IS5drH84vSNcAQ"
+ "keys_sig": "g-3lnom4wj8Ddn-T24lDbShrKEkBOtNtCLSO1UeFov1XvbvOkU6JY4yR2vHJjLQXxh_ZGCI2tQUwQp2rrhKWDw"
 }
