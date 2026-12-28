@@ -1,12 +1,12 @@
 {
  "v": 1,
- "updated": "2026-12-28T12:47:43Z",
+ "updated": "2026-12-28T23:21:48Z",
  "revoked": [
   "05dc72a5",
   "57d55fd4",
   "7af6fef0"
  ],
- "sig": "98otH9yic2FqySbERgmQS2gW35-Aym9KwIDJFOP1IsY-pyZJwSu-jeerxzbpxXptDpeRkKXxNqPzJqFJeXKJAw",
+ "sig": "VemN9zfS213bC43igA33Wnea3a0nAiVHIwA5PyMiFzEFcaviDKtj2VqOfmnAK_oMVVJ3xuw78MsoVQnqVpHxCA",
  "ends": {
   "043be8ba": "2026-12-05T08:06Z",
   "5662e5cc": "2026-11-16T23:41Z",
@@ -17,16 +17,16 @@
   "cac5719c": "2026-11-16T00:41Z",
   "e13d6add": "2027-01-02T08:17Z"
  },
- "ends_sig": "eoqvbrsL2fYtwSjD6aRXaRENqinu3R6V4224xdjzaHtK2LkQ2YnU8FapLV6rqNTANMe6lHi3pboIAs3waIS5DA",
+ "ends_sig": "eXxwvWdJ53I0QrnFJeKJfSB-EZ-dgrVkc-iz80xmWPPNYxV0EC5BnhaFcL0IP-GLAQJXp-DhsqcjReChPDabBA",
  "names": {
   "e13d6add": "fdvkB7-gotPfvAXE"
  },
- "names_sig": "UFd3j2JK62CEWilngRxBZz40hzhcCVD9-VydOPhXnRmAwauC9hYAKji58hAILSruNCxivVEhNg9AphaiNC-iDw",
+ "names_sig": "4TcYzIafa4PhmaecG7J1a4s9VyXXk9umYb15S_KQ4iTRo3P-XbcTWX2KDuZaesjtgJwTSBHI3Vkzfe9JfAFQAw",
  "keys": {
-  "e13d6add": "engj25Vg5dejPuklyCpDxqHJR5unUcn-8dks2B8oHtPGpWCbQ4u8CaZ5.ikO9Ur4M9XZ4rpKK882AzWCSc213HoxxO7xQpnnYVtEpbJVqdXrTfu32.hW-aTNbVCuz5xJzRPJHRkw2AnzxvNejGLpkhmFXVZBOyh4vUBzGFGVbE",
-  "9416ce21": "nFXortNGVqR4I70S7_hKik1dNUGc_CckRqgzt_aoTZWTSAxJgVEZcF9O",
-  "5b9aa134": "-ShntieyGSnalC60UjmzZ3eglegYHs6VHG2BcNPFl4Z795l5-3PRJiap",
-  "b9e7909d": "vPV2mOrbZ774Kd4lN1eVG3o2snC8n4yz5-Wlru-mYHSI4KPrmYIkZGpp"
+  "e13d6add": "n3y-BVxJzF3HQuTSOEYlU4Bufg-sYeo3kC8P6xTJjD-In0uq4HzEn8-P.FUU82FEC9Nzsg5eM5ZwV-Fkbg2pFwYLBnMY9OA_UqbAFHadhCZgot3ep.d0GBecKUGldUcgG2Midsbj19mO8GwOlKiTob9jqM-6JkFxhlhyJR2kQz",
+  "9416ce21": "96hLbL7btNNF6Fz7mIgBvigzWhiXEDFHihWIe-9cDonbmBAixvDCTxij",
+  "5b9aa134": "oLSbjL-8TGZcu_28dN1Jg_IeNDrXboCJ1WqCNn32lK8D4XSWr5XsSNMQ",
+  "b9e7909d": "o1etTZavRpDcmpqkyBaJYoyjxqMarupaJODyjl3lw20E8-r9AEWuQHGH"
  },
- "keys_sig": "VBSTwtiFysk0krnnb5_233QCh-KbsERq5aGy3LluRgRJiy7NZ5z4rUcLPuJ2QySyRwgWFPJBzSF2YI7j1sBhDw"
+ "keys_sig": "i7Cx7XCOp-zfUvoVljeN5lVQweItzE4MER16QdnQk6Ge7v9ysnaaWldHPWzptNIKjVo0jKC_sIfZYf-zEMXVBg"
 }
