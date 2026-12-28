@@ -1,12 +1,12 @@
 {
  "v": 1,
- "updated": "2026-12-28T08:17:48Z",
+ "updated": "2026-12-28T08:55:45Z",
  "revoked": [
   "05dc72a5",
   "57d55fd4",
   "7af6fef0"
  ],
- "sig": "zhO6Oxs_tNxNF7mBxg9EAD-qXOCqfQX7KIV4XUmzYO3WHdEXTl2RKvbq_DPSrG57f-HM3Un8HKZBHVEfqUq2Dw",
+ "sig": "TgKjb03KP9sOZjSPwj0yDgugJcp5yRC24XloyIL2MgKuupm_YZc0WZSP9sJ-PYsk-6WC6FUqT2P2OTpk-J3rAA",
  "ends": {
   "043be8ba": "2026-12-05T08:06Z",
   "5662e5cc": "2026-11-16T23:41Z",
@@ -17,16 +17,16 @@
   "cac5719c": "2026-11-16T00:41Z",
   "e13d6add": "2027-01-02T08:17Z"
  },
- "ends_sig": "_2tD38CVudM2A8OnFQwoIG1lfRNY6sFh0Io4FH5Sf_Ze7EIr4D5a6Pn8FqTZBe970iQJo2UCYHxWKb2zk-7UAQ",
+ "ends_sig": "IK75HxMQ7oxX2r2n05qU7CTSQN_u__8kVSWcMfqjNSSIRUaV634dmQ4z7XHXOUWHx5IfwxhDk-Qv31S-r7tkAw",
  "names": {
   "e13d6add": "fdvkB7-gotPfvAXE"
  },
- "names_sig": "FXdlQIG1j7CQKkBtPJLJ5-hv9oyeIexWBaMUIDBgYksn_JSyQ0jKGqT3izxnqGr_bPvU-4lEoYPnR_lyXYSmCA",
+ "names_sig": "oYi259zvLJb64AFIZTW1SEDxzi5F1zB6Ki9pE0pMQJ0f8I-h6BB7Je_SRkAGC5rp3F1AiWAWjIe3Hv5c2SGyBQ",
  "keys": {
-  "e13d6add": "nYcl3nGov5RbyEME_P2bLYHw24BfbvaOui9fCeMsL73ACBmuucTIsAIS.43SaBE2Fwic4Zyh0TaeW8QhZbbpLeAyK-fTv2i04iHaMxKyBos24KsWD.PIOBTBDCyntaDSVJU6ZzFBkbrHO8rx3o2vL0PZC_ZozfQB18F6X9xYr3",
-  "9416ce21": "b9ls2RTiJQy-r8aSvGCCyxniM6v0Gw-y0-PdS6QfholtzRLtM9aaTwhV",
-  "5b9aa134": "qd5IF9ZzCMQKt2bcQe4UVdHnc4LIFk15VBkXyXd9ZG0wv0WQnIj-x2bG",
-  "b9e7909d": "Iw4jNRtb2our-YOctVrLLwkq-5DvmEP5Yd7BbvBjNQKkApixdbtEbL_J"
+  "e13d6add": "m9Ky9OJBsu2wmN7NhcVkh3k2Ajd56GSZe38ObD8BEdNFLgZxzlGbwp-Q.d0xMjHSVrYhO4_vn1QIQr5YSRIM3bXxh5LMgGPMHo2qZ0WE9RNPaSNQA.OwMaR2FiVGHFUPI9lz21sCtTccS-KrWHL2egvLR1-cCNXXJhpqAjiwuy",
+  "9416ce21": "S8eNthvQSoskpZJLB6aTDZMUePk_mNQsrj6YY91lXz_hwCAKZQzIw5Cp",
+  "5b9aa134": "e4TA7Bjdg0E7jL3pCSAELNM8FCYYlfRvrHlvMl531L-gXiIzb9eYCYVJ",
+  "b9e7909d": "1FjbFfIvVzHoq0wIFDMkjGAK7NU-M6YBVrEpEMpKEDELYGLII3go5ssE"
  },
- "keys_sig": "8j1wBaJQLcfjcIaIERvIejGfreYAFYIOGdgTYBtURS2f15yd-dbbnifeVmVVYzB471sQ3TFz16P_wUCwYhnDBQ"
+ "keys_sig": "boKHp-VNb6PCgUhZH2EC2M1hFl5hz2-K9k3aSOlISHWfEyXYWMqy4rwcNT3vXQlhR8QXFdy_LGPkoeXbRvTgCw"
 }
