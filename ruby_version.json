@@ -1,10 +1,10 @@
 {
- "version": "2026.12.29.0754",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.29.0754/Ruby-Setup.exe",
- "sha256": "983ec41da57244dce1eb979acfc5649edad7666ba5113a9cba99b6f723d4a83b",
- "size": 95330827,
- "notes": "- Avatars > Toggles: every toggle and slider on your avatar in one list. By voice: \"toggle hat\"\n- Remote link: let friends flip the avatar toggles you press Share on. Nothing is shared until you do\n- Outfits go on more completely: what your avatar turns on by itself is put right\n- VR moves goes back to the normal moves by itself when your avatar has no wall sensor",
- "sig": "2cloDNpeK-BpPV3C07-uwsgFB4O04_6iDwvnuw11UpC27qhXpEkEijQ19IbydweYOb1PqACvalajrANB9eeCAg",
- "notes_more": "- The running page notices when VRChat closes or opens again\n- New switch on the Chatbox page: Small background, only a slim bar behind your words in VRChat\n- Toggles screen: toggles sit in their groups, sliders show their value (or type one), and there's a filter and Show all\n- Toggles screen: a Random look button mixes your clothes, accessories and colours without leaving you undressed. Go back returns to your own look\n- Help & updates: Send on Problem report takes it straight to the person who gave you Ruby. What you said stays out of it\n- Remote link: Copy link now gives a page on Ruby's website, with sliders and toggles that update live. Links you already gave out still work\n- When your key runs out, type your name and press Ask on the key screen: the new key comes by itself\n- Remote link: asking the AI a question works again\n- Say \"Ruby, translate that to Spanish\" to send your last line again in another language (\"translate my last chatbox\" works too)\n- \"Ruby, repeat what you said\" now says Ruby's last answer again\n- Remote link: closes while VRChat is closed, and opens again by itself (same links)",
- "sig_more": "faWLov69tlbihop2ekW6zOD8mINN-84IuMFx3ar4Z2EoABmWo1mRoqyh85OB5Pph2qqYCkIVKDazDcs_cKqTBw"
+ "version": "2026.12.29.1422",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.29.1422/Ruby-Setup.exe",
+ "sha256": "b5f38609c8bffe3ed68ad60ce5edc37cfcad91f5fd9e08a0e6447570bc97ff34",
+ "size": 96145907,
+ "notes": "- Leash: a friend can pull your avatar's leash and you walk along (Settings > General > Leash; off until you turn it on, \"Ruby, leash off\" stops it)\n- New Connections page: link a PiShock (beep, vibrate, shock) with your own limits, a Stop button and a choice of who may use it. Off until you turn it on",
+ "sig": "uwYtQkdO7-sB1uRD-wzSDpTtAfHYUi6YFBhqpAavw5H6rtOjs3fNWnPY37OKo_q2Rgc_5ZFCFkFSH5p2XpyxBg",
+ "notes_more": "- bHaptics vest: it buzzes when your avatar is touched, headpats and boops too (Connections; off until you turn it on). Works without bHaptics Player, for the TactSuit Air and Pro\n- Remote link: now only on Ruby's website, with no daily limit. Links that start with ntfy.sh stop working: press Copy link and send people their new ones\n- PiShock: type your own strongest and longest, and choose \"No wait\" between uses\n- PiShock: up to 15 seconds, and Stop now also ends the one that's running",
+ "sig_more": "ouGv5j96gzkE7AOZt56gtRueuelB-oQmuuY-R1Pcfn_mlgttxwMyc1crztpsOFvVa3xM5sToKPz1YcEpRHjGBA"
 }
