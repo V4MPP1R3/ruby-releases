@@ -1,10 +1,10 @@
 {
- "version": "2026.12.29.1422",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.29.1422/Ruby-Setup.exe",
- "sha256": "b5f38609c8bffe3ed68ad60ce5edc37cfcad91f5fd9e08a0e6447570bc97ff34",
- "size": 96145907,
- "notes": "- Leash: a friend can pull your avatar's leash and you walk along (Settings > General > Leash; off until you turn it on, \"Ruby, leash off\" stops it)\n- New Connections page: link a PiShock (beep, vibrate, shock) with your own limits, a Stop button and a choice of who may use it. Off until you turn it on",
- "sig": "uwYtQkdO7-sB1uRD-wzSDpTtAfHYUi6YFBhqpAavw5H6rtOjs3fNWnPY37OKo_q2Rgc_5ZFCFkFSH5p2XpyxBg",
- "notes_more": "- bHaptics vest: it buzzes when your avatar is touched, headpats and boops too (Connections; off until you turn it on). Works without bHaptics Player, for the TactSuit Air and Pro\n- Remote link: now only on Ruby's website, with no daily limit. Links that start with ntfy.sh stop working: press Copy link and send people their new ones\n- PiShock: type your own strongest and longest, and choose \"No wait\" between uses\n- PiShock: up to 15 seconds, and Stop now also ends the one that's running",
- "sig_more": "ouGv5j96gzkE7AOZt56gtRueuelB-oQmuuY-R1Pcfn_mlgttxwMyc1crztpsOFvVa3xM5sToKPz1YcEpRHjGBA"
+ "version": "2026.12.30.2335",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.30.2335/Ruby-Setup.exe",
+ "sha256": "d1f2cf46670c968d48123968e5474851c05e5c9abfa0f8378025720cda7e27a2",
+ "size": 96830633,
+ "notes": "- Leash: a friend can pull your avatar's leash and you walk along (Connections > OSC leash; off until you turn it on, \"Ruby, leash off\" stops it)\n- Connections: PiShock, the haptic vest and the leash each have their own tab\n- PiShock: Stop is quicker",
+ "sig": "X3kRTnYj70SAnlhQOLDBMdAeyARmv6p_y_8uHsNZsgCFnc3xLv3suxhtDkDuONVa5TjDlWTPaai2-3ySc9M4Bg",
+ "notes_more": "- Headpat counter: counts pats on your head in VRChat and shows today's number in the chatbox (Chatbox page; off until you turn it on; your avatar must sense them)\n- PiShock: with two shockers, pick Both to use them together\n- PiShock: trigger words. Pick a word, and saying it in normal talk sets off the beep, vibrate or shock you chose. Off until you turn it on\n- Height can go much lower and higher than VRChat's menu: anywhere from 1 centimeter to 10000 meters\n- PiShock: with the hub plugged into your PC, Ruby talks straight to it over USB, so everything is quicker, Stop too\n- PiShock: trigger words can also count when other people in VRChat say them. Off until you turn it on\n- PiShock without the USB cable reacts about half a second sooner\n- Small heights work: \"point zero one meter\" and \".01 meter\" are 1 centimeter, and numbers that start with a point keep it in the chatbox\n- Big heights work: \"height 10,000 meters\", \"a thousand meters\" or \"10 kilometers\"\n- Song lyrics work with free Spotify, no sign-in needed (the Spotify app has to be on your PC)\n- Toys (18+), under Connections: Ruby vibrates them from your avatar's contacts, no OscGoesBrrr needed. Your own limits, Stop, and friends only if you let them",
+ "sig_more": "FhhmeI8Anlo6IBHCrUZTQgZSmPftaRGyj5xVVJR81c0WO1GdKv0PakQI7GRarCPjxvnWEpL7dQK5v3FleioaDg"
 }
