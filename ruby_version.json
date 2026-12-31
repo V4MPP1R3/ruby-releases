@@ -1,8 +1,8 @@
 {
- "version": "2026.12.31.0615",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.31.0615/Ruby-Setup.exe",
- "sha256": "f897e60ed162d27e56a5b2802b35ca398e53186b75d11a777330dff2c7df4b4f",
- "size": 101077664,
- "notes": "- Desktop body (Alpha tab): a relaxed way to stand with Arms free, and hold Left Ctrl to move your hands with the mouse\n- Desktop body: a switch turns the controls off and on while VRChat stays open\n- Avatars page: a box to set your height, with a Normal button",
- "sig": "cN81Rh9HZwUcC_1HU_6l1dMGZYSJJqyEWIXmbEMYnGkzS5fBfe8I2O0p70l14irbiqHSBQgo9XBVDwTz2UmACA"
+ "version": "2026.12.31.1437",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.31.1437/Ruby-Setup.exe",
+ "sha256": "ea8c6824011dbc6aae632509c9258c65069c7685cd8218776b15ef5a9fc97a98",
+ "size": 95318665,
+ "notes": "- If Ruby's own files are changed (checked at start and every hour), or a debugger is attached to Ruby, whoever gave you Ruby is told. It looks only at Ruby itself\n- Ruby's terms are updated to say what Ruby sends. You'll be asked to accept them once\n- Ruby takes less space once installed",
+ "sig": "Lz36v9xxiM7cPAcPcg3VMWFpvW2XNzm1oISSdHPLogpSDgyPDgd0YyDxqurpkvuy4IGskhCJpaFDl-LSEtxBAg"
 }
