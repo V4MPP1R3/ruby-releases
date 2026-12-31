@@ -1,8 +1,8 @@
 {
- "version": "2026.12.31.0338",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.31.0338/Ruby-Setup.exe",
- "sha256": "7b2aa13416731ea224860b3002517203c61d5206ff73e9a428b6f802d353866c",
- "size": 101003359,
- "notes": "- Setup: picking a folder like Program Files now gives a plain message instead of failing with \"Access is denied\"",
- "sig": "-1829WRwoW2bApqmiuUogNNGPmbZ2BVkCIXBdCUJtvBxeeICpCd4yl8civpGwLMeVvRDZ-pSIsz6RE39AnwQCw"
+ "version": "2026.12.31.0615",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.31.0615/Ruby-Setup.exe",
+ "sha256": "f897e60ed162d27e56a5b2802b35ca398e53186b75d11a777330dff2c7df4b4f",
+ "size": 101077664,
+ "notes": "- Desktop body (Alpha tab): a relaxed way to stand with Arms free, and hold Left Ctrl to move your hands with the mouse\n- Desktop body: a switch turns the controls off and on while VRChat stays open\n- Avatars page: a box to set your height, with a Normal button",
+ "sig": "cN81Rh9HZwUcC_1HU_6l1dMGZYSJJqyEWIXmbEMYnGkzS5fBfe8I2O0p70l14irbiqHSBQgo9XBVDwTz2UmACA"
 }
