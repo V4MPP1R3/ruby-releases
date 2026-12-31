@@ -1,12 +1,12 @@
 {
  "v": 1,
- "updated": "2026-12-31T11:33:27Z",
+ "updated": "2026-12-31T11:44:04Z",
  "revoked": [
   "05dc72a5",
   "57d55fd4",
   "7af6fef0"
  ],
- "sig": "27todNRJNZOy2ENaMjyrUn0XNYWr-_IUNdC2X0stY06v1tjcXZw1rSppbFnSB3b3r5KR7y-X7o-ET2SnD815Bw",
+ "sig": "jDGMj9v8plFxmaCJ6PqXWbq8YkS5Movel77YYym00UJgLiisufihw4FHPfhzC_v59TPSHnFHJiMMGrl3PTWQAA",
  "ends": {
   "043be8ba": "2026-12-05T08:06Z",
   "5662e5cc": "2026-11-16T23:41Z",
@@ -18,21 +18,21 @@
   "e13d6add": "2027-01-02T08:17Z",
   "f8cd3589": "2027-01-14T11:33Z"
  },
- "ends_sig": "hIwDbHbnMLCVOEdOzoe2oGJdG1wckdRT3zzFCK8epx4UQfy7J3A05eUpHiGajEV7_2m1VAY9JPPHXR2p9vg1Cg",
+ "ends_sig": "CtwO80CITkG5khPC-MnH6S8ndR831KY1KOqa9lIkrtjtAQx-R13OPqECI2Ry5wpnws9WrrNqju0EdaRqtRzcCQ",
  "names": {
   "e13d6add": "fdvkB7-gotPfvAXE"
  },
- "names_sig": "69pwtQjsGjrC1lCuh8x9zhP9Tb0EurKGPGbxEvKV6nyJEtJL8MOxQACiXQiQwvLPydMVLnvmCwe8f9QxxwNJCA",
+ "names_sig": "AR4a8G07Ko7xYjwTUuEQDOj1y7Ny-XAZtIsIK_cPGfxNe751PWZObHyfbnk8sgOgC1-v4eb25aoTgsTTpq2qBw",
  "alpha": {
   "f8cd3589": "fcNcOtnPbC1gPpe9RhTlXCY0aTo"
  },
- "alpha_sig": "XJMF43l3mzwhk4fu9zpJSyXQnPMeMG4eO-V_P0Wdhdg6LOVmkH_qSBGSTsoF5EFtwSwnW1xJWzznrBkORO6jDA",
+ "alpha_sig": "LO_Qse3Ai9nUlmpnXh5MHU4W_pVuonYgBM0XjXwNE7_lA3cgRrJ5nZV8c757_X0WgQJ-RBULYZ8PSSKNyKBcBg",
  "keys": {
-  "e13d6add": "TYXYX_F_eQzpS0uHBMd62FOtOebPhiZFgSNMoeHWWYy2fOvZBg1LkrH2.IFd1htLs1vIYV2r034b_HHrueHcQayKr_tlNowRsQXCTZRhO-wNO5IMZ.KO9lniXi_N0xTZJB69uvPILu13C7rzYo4KaH5Z49s4VHYcfF5LsUmzBq",
-  "9416ce21": "lfmnAh1fq32aPqyO-mdLwa7tk4FC_hKBnFw52KcW8xTSJxzB_Bhb9Wg3",
-  "5b9aa134": "Gr3m2GaOlcx7xvhVwozb02_uSNiFUna7TuVD8-xLDdyOyt25JwsWXVKV",
-  "b9e7909d": "d5WAYrzxU5tkxK_1jxeysvPpA3ZVPsmmJQkCRybn5G6Zf4zXACBLcCOb",
-  "f8cd3589": "TjTLaOm3AqrLdu9vlruk4hMyQIqMI-o0IAD7--hWHisXQgUQCQMLncuN"
+  "e13d6add": "kY9tEH9Y9HqIUZXBLwLeRSmbxpwaKW_k9psFil5HAh60F8PQ0AGXCC0F.JkLh5krUpxZiWL4FoOvtA-YjIltc9xsmzbAD1q7MOIdrw5lRCkyz_OD7.LHuwNyZwRns1M7fQQnMuPibcxuOdNpxt9uYri_huxghjX_bBhfUFH_MR",
+  "9416ce21": "tzWd2q2CcfqBd0PEZFsMwX7UMdbuMGcKxLmVJ2TMI7Ih8bFOIa0xIfym",
+  "5b9aa134": "RA2GdXh3DgBXvOX-6VO-SFaa2ig45Zu55CNdKsDvz7FUZeiB9DMLD9LF",
+  "b9e7909d": "MGHeoS2M8h-3hmah6qOkVmkJxGd1NDB_HB22ctVYvIFG7F5CnSuq9ZHM",
+  "f8cd3589": "kMfSKGVzsIWP2eLHPrBN8H_07Y7X8v7oNLfOrAbCrYo5Xp2BPn04heJn"
  },
- "keys_sig": "HkI-oPl9FIfYWubf2G4So1_uVYgq8iA6BA_Kj8IZVWECb5hoLTaTS7IpJHd9Q7NZckdA2zqiXimUCGPP1e7PDw"
+ "keys_sig": "_qGFe5O24_nMEgJny31qKoeVriXqfKPsRJRjXaQSeG4fokG4JLS0A24-XJUkyjDvePQ7ZsBusv4MtnRzJs9mBg"
 }
