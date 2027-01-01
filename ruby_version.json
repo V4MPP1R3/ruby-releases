@@ -1,8 +1,8 @@
 {
- "version": "2026.12.31.1704",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.31.1704/Ruby-Setup.exe",
- "sha256": "bfde5496f635c1fc9a267b0656dadd94338b187e3c281627ef3df4f79ec60b7a",
- "size": 95337332,
- "notes": "- Lovense toys: fixed avatar (SPS) touches not setting off the toy\n- Lovense toys: choose whether your toy follows movement, depth or both",
- "sig": "fyloIyfSyiIdiXtRtR24x5wXYdUNbRNvn1bAePA6PFzWO0vtjO9FgySuKibETCPWqwITnSohZ75-jphC9yiVAQ"
+ "version": "2027.01.01.0044",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2027.01.01.0044/Ruby-Setup.exe",
+ "sha256": "0976b889055e5c11d5e73bd9e490b0aaa87e50b528cb666f6ceeaa63cce59bfb",
+ "size": 95378666,
+ "notes": "- VR moves: teleporting in the middle of a jump no longer leaves you in the floor\n- VR moves: Surfaces reaches floors much further away\n- The uncensored AI now takes about 1 GB less disk space",
+ "sig": "YMFqmP5PFmiS5s1Ex_FEgDxUgMS9dOyymnAcPiy-6tMM_oSPTrQV1uTEAUd4UX3HOc4bnzmT9WunhrBzUT3_Ag"
 }
