@@ -1,8 +1,8 @@
 {
- "version": "2026.12.31.1437",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.31.1437/Ruby-Setup.exe",
- "sha256": "ea8c6824011dbc6aae632509c9258c65069c7685cd8218776b15ef5a9fc97a98",
- "size": 95318665,
- "notes": "- If Ruby's own files are changed (checked at start and every hour), or a debugger is attached to Ruby, whoever gave you Ruby is told. It looks only at Ruby itself\n- Ruby's terms are updated to say what Ruby sends. You'll be asked to accept them once\n- Ruby takes less space once installed",
- "sig": "Lz36v9xxiM7cPAcPcg3VMWFpvW2XNzm1oISSdHPLogpSDgyPDgd0YyDxqurpkvuy4IGskhCJpaFDl-LSEtxBAg"
+ "version": "2026.12.31.1704",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2026.12.31.1704/Ruby-Setup.exe",
+ "sha256": "bfde5496f635c1fc9a267b0656dadd94338b187e3c281627ef3df4f79ec60b7a",
+ "size": 95337332,
+ "notes": "- Lovense toys: fixed avatar (SPS) touches not setting off the toy\n- Lovense toys: choose whether your toy follows movement, depth or both",
+ "sig": "fyloIyfSyiIdiXtRtR24x5wXYdUNbRNvn1bAePA6PFzWO0vtjO9FgySuKibETCPWqwITnSohZ75-jphC9yiVAQ"
 }
