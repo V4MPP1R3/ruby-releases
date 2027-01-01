@@ -1,8 +1,10 @@
 {
- "version": "2027.01.01.0044",
- "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2027.01.01.0044/Ruby-Setup.exe",
- "sha256": "0976b889055e5c11d5e73bd9e490b0aaa87e50b528cb666f6ceeaa63cce59bfb",
- "size": 95378666,
- "notes": "- VR moves: teleporting in the middle of a jump no longer leaves you in the floor\n- VR moves: Surfaces reaches floors much further away\n- The uncensored AI now takes about 1 GB less disk space",
- "sig": "YMFqmP5PFmiS5s1Ex_FEgDxUgMS9dOyymnAcPiy-6tMM_oSPTrQV1uTEAUd4UX3HOc4bnzmT9WunhrBzUT3_Ag"
+ "version": "2027.01.01.0436",
+ "url": "https://github.com/V4MPP1R3/ruby-releases/releases/download/v2027.01.01.0436/Ruby-Setup.exe",
+ "sha256": "6d7a69f71e57a808dfb200ab88153593756c55c0fc102350e2e93d3b555417a6",
+ "size": 91316995,
+ "notes": "- One-word replies like \"No\" or \"What?\" get lost less often\n- Smaller download and install\n- Set up AI no longer needs Ollama for the Light and Uncensored AIs: a much smaller download\n- If Ruby installed Ollama for you, she now runs the AI without it and removes it by herself: about 3 GB back\n- Saying \"bwah\" or \"mwah\" now types it that way",
+ "sig": "LG3jUDQIZBFI5ScxqpWVZq9z32IxMuL0pQcRmVHJvk3xAlo2xBd3YC3xikchuzz8PfH_SBBdvolhiHWHNjbxCA",
+ "notes_more": "- Ruby picks the graphics card or the CPU for her AI by herself (Run AI on), and warns you first when memory is low\n- Home's Last run only counts real problems, not things like VRChat being closed",
+ "sig_more": "9KuMk8baipgZHaNcPzQz8oyOXqtnHnb0sGxA8Ye2gZJ88Id0ZHUNYKVgd-kwQAgdcz0rUNUuBhJyeG3sEfysDw"
 }
